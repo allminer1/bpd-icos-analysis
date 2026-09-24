@@ -1,0 +1,25 @@
+"Metric","Value"
+"n",95
+"BPD+",57
+"BPD-",38
+"Predictors",9
+"AUC single 10-fold",0.816
+"AUC repeated 10-fold (mean)",0.817
+"AUC SD across repeats",0.006
+"AUC pooled out-of-fold",0.818
+"95% CI lower",0.731
+"95% CI upper",0.904
+"Sensitivity",0.719
+"Specificity",0.789
+"PPV",0.837
+"NPV",0.652
+"Accuracy",0.747
+"Threshold",0.594
+"Brier score",0.168
+"Calibration slope",1.132
+"Calibration intercept",0.001
+"AUC apparent",0.832
+"Bootstrap optimism",0.036
+"AUC optimism-corrected",0.797
+"Permutation P",0.002
+"Random forest OOB AUC",0.763

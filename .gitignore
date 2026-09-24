@@ -1,0 +1,7 @@
+*.rds
+*.gz
+*.tar
+data/
+counts/
+.Rhistory
+.DS_Store

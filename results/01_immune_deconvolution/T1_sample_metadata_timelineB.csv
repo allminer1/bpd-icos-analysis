@@ -1,0 +1,96 @@
+"gsm","subject","timepoint","day","group","bpd_label","sex","ga_weeks","birthweight_g"
+"GSM804116","1","B",14,"BPD-","no BPD","female",32,1130
+"GSM804117","2","B",15,"BPD-","no BPD","female",26,850
+"GSM804118","3","B",15,"BPD-","no BPD","male",30,1150
+"GSM804119","4","B",15,"BPD-","no BPD","male",30,1300
+"GSM804120","6","B",13,"BPD-","no BPD","male",30,1450
+"GSM804121","7","B",12,"BPD+","mild","female",29,1140
+"GSM804122","8","B",13,"BPD-","no BPD","male",30,1300
+"GSM804123","12","B",15,"BPD+","mild","male",29,1370
+"GSM804124","13","B",15,"BPD-","no BPD","male",30,1100
+"GSM804125","14","B",16,"BPD+","severe","male",22,550
+"GSM804126","15","B",15,"BPD+","severe","female",25,625
+"GSM804127","17","B",15,"BPD+","severe","male",31,1000
+"GSM804128","19","B",14,"BPD+","mild","male",26,900
+"GSM804130","22","B",13,"BPD+","severe","female",24,700
+"GSM804131","24","B",15,"BPD+","mild","male",22,600
+"GSM804132","26","B",15,"BPD+","severe","male",25,690
+"GSM804133","29","B",15,"BPD+","mild","male",24,760
+"GSM804134","30","B",15,"BPD-","no BPD","male",31,1200
+"GSM804135","31","B",15,"BPD-","no BPD","female",31,1500
+"GSM804136","32","B",14,"BPD+","severe","female",26,690
+"GSM804137","34","B",14,"BPD+","mild","female",31,800
+"GSM804138","35","B",13,"BPD-","no BPD","female",28,1480
+"GSM804139","36","B",14,"BPD-","no BPD","female",31,1300
+"GSM804140","37","B",13,"BPD-","no BPD","female",30,1350
+"GSM804141","38","B",13,"BPD+","mild","male",28,950
+"GSM804142","39","B",13,"BPD+","mild","male",27,1390
+"GSM804143","40","B",14,"BPD+","mild","male",26,650
+"GSM804144","41","B",14,"BPD+","mild","male",26,730
+"GSM804145","44","B",15,"BPD+","mild","female",25,790
+"GSM804146","45","B",15,"BPD+","mild","female",30,800
+"GSM804147","47","B",16,"BPD-","no BPD","male",28,1340
+"GSM804148","48","B",16,"BPD-","no BPD","female",28,1230
+"GSM804149","49","B",14,"BPD+","mild","male",28,1380
+"GSM804150","50","B",14,"BPD+","mild","female",28,1280
+"GSM804151","51","B",14,"BPD+","moderate","male",25,885
+"GSM804152","52","B",13,"BPD+","mild","male",27,1120
+"GSM804153","53","B",15,"BPD-","no BPD","female",30,1130
+"GSM804154","54","B",15,"BPD-","no BPD","female",31,1460
+"GSM804155","55","B",14,"BPD-","no BPD","female",29,1150
+"GSM804156","56","B",14,"BPD+","moderate","female",27,800
+"GSM804157","57","B",14,"BPD+","moderate","female",27,600
+"GSM804158","58","B",15,"BPD-","no BPD","female",29,1245
+"GSM804159","59","B",15,"BPD-","no BPD","female",29,1440
+"GSM804160","60","B",15,"BPD-","no BPD","male",30,1390
+"GSM804161","61","B",15,"BPD-","no BPD","male",30,1440
+"GSM804162","62","B",13,"BPD-","no BPD","female",31,1230
+"GSM804163","63","B",13,"BPD+","mild","female",29,980
+"GSM804164","64","B",14,"BPD+","mild","male",28,1000
+"GSM804165","66","B",14,"BPD+","mild","male",24,1040
+"GSM804167","69","B",14,"BPD+","mild","female",26,800
+"GSM804168","70","B",14,"BPD+","mild","male",29,1340
+"GSM804169","71","B",14,"BPD-","no BPD","female",28,1000
+"GSM804170","72","B",17,"BPD+","severe","female",25,595
+"GSM804171","73","B",14,"BPD-","no BPD","female",29,1270
+"GSM804172","74","B",14,"BPD-","no BPD","male",31,750
+"GSM804173","78","B",14,"BPD+","mild","female",26,720
+"GSM804174","80","B",14,"BPD-","no BPD","female",32,1400
+"GSM804175","81","B",14,"BPD-","no BPD","male",31,1500
+"GSM804176","82","B",14,"BPD-","no BPD","male",29,910
+"GSM804177","83","B",14,"BPD+","severe","female",26,710
+"GSM804178","84","B",14,"BPD+","moderate","male",30,1400
+"GSM804179","85","B",14,"BPD-","no BPD","male",28,1280
+"GSM804180","86","B",14,"BPD+","mild","male",28,1000
+"GSM804181","88","B",14,"BPD-","no BPD","female",32,1400
+"GSM804182","89","B",14,"BPD+","mild","female",29,1440
+"GSM804183","91","B",12,"BPD+","mild","male",25,690
+"GSM804184","92","B",14,"BPD-","no BPD","female",32,1060
+"GSM804185","93","B",14,"BPD+","moderate","female",24,550
+"GSM804186","96","B",14,"BPD+","mild","male",26,840
+"GSM804187","98","B",12,"BPD+","mild","male",25,600
+"GSM804188","99","B",13,"BPD-","no BPD","male",27,1200
+"GSM804190","101","B",14,"BPD+","moderate","male",27,770
+"GSM804191","103","B",14,"BPD+","moderate","female",24,570
+"GSM804192","104","B",14,"BPD+","moderate","male",26,940
+"GSM804193","105","B",14,"BPD+","severe","male",25,760
+"GSM804194","106","B",17,"BPD+","mild","female",29,1100
+"GSM804195","107","B",15,"BPD-","no BPD","male",29,1350
+"GSM804196","108","B",14,"BPD+","mild","male",25,600
+"GSM804197","109","B",14,"BPD+","mild","male",27,1000
+"GSM804198","110","B",14,"BPD+","severe","female",23,620
+"GSM804199","111","B",14,"BPD+","severe","male",24,550
+"GSM804200","114","B",14,"BPD+","mild","male",26,860
+"GSM804201","115","B",14,"BPD-","no BPD","female",29,1190
+"GSM804202","116","B",14,"BPD+","moderate","female",27,1000
+"GSM804203","117","B",14,"BPD+","severe","male",30,1030
+"GSM804204","118","B",14,"BPD+","mild","male",28,1400
+"GSM804205","119","B",14,"BPD+","mild","female",27,1030
+"GSM804206","120","B",14,"BPD+","mild","male",28,1100
+"GSM804207","121","B",14,"BPD+","moderate","male",25,650
+"GSM804208","122","B",14,"BPD-","no BPD","male",31,1200
+"GSM804209","124","B",14,"BPD+","moderate","male",32,1470
+"GSM804210","127","B",14,"BPD-","no BPD","female",30,1450
+"GSM804211","128","B",14,"BPD+","severe","male",25,560
+"GSM804212","129","B",14,"BPD-","no BPD","female",28,850
+"GSM804213","131","B",14,"BPD-","no BPD","female",30,1450

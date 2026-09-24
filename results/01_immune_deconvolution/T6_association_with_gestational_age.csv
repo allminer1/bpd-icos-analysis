@@ -1,0 +1,16 @@
+"Cell type","Spearman rho vs GA","P","q (BH)"
+"T cells CD4 memory resting",0.415,2.96e-05,0.000234
+"Neutrophils",-0.413,3.12e-05,0.000234
+"T cells CD8",0.399,6.31e-05,0.000315
+"Macrophages M0",-0.353,0.000454,0.0017
+"Macrophages M2",0.298,0.00333,0.00999
+"T cells CD4 naive",0.261,0.0107,0.0268
+"Eosinophils",-0.207,0.0442,0.0946
+"T cells CD4 memory activated",0.186,0.0714,0.134
+"Mast cells resting",0.129,0.214,0.356
+"Monocytes",-0.117,0.26,0.39
+"Dendritic cells activated",-0.084,0.42,0.573
+"NK cells resting",-0.066,0.527,0.607
+"B cells memory",0.06,0.565,0.607
+"Plasma cells",-0.06,0.567,0.607
+"B cells naive",0.011,0.917,0.917

@@ -1,0 +1,19 @@
+{
+  "title": "T-cell costimulation genes and immune composition in bronchopulmonary dysplasia: analysis code and intermediate results",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-09-24",
+  "description": "R analysis pipeline and intermediate result tables for the IJMS manuscript ijms-4587310 (Tarabayeva et al.). Includes CIBERSORT (LM22) deconvolution of GSE32472, LASSO modelling of nine candidate genes with repeated stratified cross-validation, stability selection, selection-inclusive nested cross-validation, and external validation in GSE220135. All input data are public GEO datasets.",
+  "creators": [
+    {"name": "Tarabayeva, Anel", "affiliation": "Asfendiyarov Kazakh National Medical University"},
+    {"name": "Abilbayeva, Arailym", "affiliation": "Asfendiyarov Kazakh National Medical University"},
+    {"name": "Seitkhan, Balaussa", "affiliation": "Asfendiyarov Kazakh National Medical University"},
+    {"name": "Isgandarov, Iskander", "affiliation": "Institute of Plant Biology and Biotechnology"},
+    {"name": "Abeuova, Gulbarshyn", "affiliation": "Kazakh-Russian Medical University"},
+    {"name": "Izmailova, Slu", "affiliation": "Asfendiyarov Kazakh National Medical University"}
+  ],
+  "keywords": ["bronchopulmonary dysplasia", "ICOS", "CIBERSORT", "LASSO", "GSE32472", "GSE220135"],
+  "license": "MIT",
+  "grants": [],
+  "notes": "Funded by the Science Committee of the Ministry of Science and Higher Education of the Republic of Kazakhstan, grant AP22786227."
+}
