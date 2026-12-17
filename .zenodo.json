@@ -1,18 +1,48 @@
 {
   "title": "T-cell costimulation genes and immune composition in bronchopulmonary dysplasia: analysis code and intermediate results",
   "upload_type": "software",
-  "version": "1.0.0",
-  "publication_date": "2026-09-24",
-  "description": "R analysis pipeline and intermediate result tables for the IJMS manuscript ijms-4587310 (Tarabayeva et al.). Includes CIBERSORT (LM22) deconvolution of GSE32472, LASSO modelling of nine candidate genes with repeated stratified cross-validation, stability selection, selection-inclusive nested cross-validation, and external validation in GSE220135. All input data are public GEO datasets.",
+  "version": "2.0.0",
+  "publication_date": "2026-12-17",
+  "description": "R and Python analysis code and intermediate result tables for the IJMS manuscript ijms-4745208 (Tarabayeva et al.; earlier version ijms-4587310). Version 1.0.0 contained the first analysis: CIBERSORT (LM22) deconvolution of GSE32472, LASSO modelling of nine candidate genes with repeated stratified cross-validation, stability selection, selection-inclusive nested cross-validation, and external validation in GSE220135. Version 2.0.0 adds the analyses of the second and third revision rounds: differential expression adjusted for prematurity and for cell composition, null-model tests of the miRNA-target link, exact nested validation with a full-pipeline permutation test, surrogate variable analysis and array scan dates, Firth logistic models of blood cell proportions in the GSE220135 cohort (Cho et al. 2023: 93 infants with methylation-derived proportions, 61 of them with RNA-seq), RNA-based T-cell subset estimates (xCell, MCP-counter, MuSiC with a neonatal single-cell reference from GSE271413), miRNA site-strength gradient, enrichment analysis of the adjusted results, and the figure scripts. All expression data are public GEO datasets; the cell proportions are from the supplementary tables of Cho et al. (Sci. Rep. 2023, 13, 12262).",
   "creators": [
-    {"name": "Tarabayeva, Anel", "affiliation": "Asfendiyarov Kazakh National Medical University"},
-    {"name": "Abilbayeva, Arailym", "affiliation": "Asfendiyarov Kazakh National Medical University"},
-    {"name": "Seitkhan, Balaussa", "affiliation": "Asfendiyarov Kazakh National Medical University"},
-    {"name": "Isgandarov, Iskander", "affiliation": "Institute of Plant Biology and Biotechnology"},
-    {"name": "Abeuova, Gulbarshyn", "affiliation": "Kazakh-Russian Medical University"},
-    {"name": "Izmailova, Slu", "affiliation": "Asfendiyarov Kazakh National Medical University"}
+    {
+      "name": "Tarabayeva, Anel",
+      "affiliation": "Asfendiyarov Kazakh National Medical University"
+    },
+    {
+      "name": "Abilbayeva, Arailym",
+      "affiliation": "Asfendiyarov Kazakh National Medical University"
+    },
+    {
+      "name": "Seitkhan, Balaussa",
+      "affiliation": "Asfendiyarov Kazakh National Medical University"
+    },
+    {
+      "name": "Isgandarov, Iskander",
+      "affiliation": "Institute of Plant Biology and Biotechnology"
+    },
+    {
+      "name": "Abeuova, Gulbarshyn",
+      "affiliation": "Kazakh-Russian Medical University"
+    },
+    {
+      "name": "Izmailova, Slu",
+      "affiliation": "Asfendiyarov Kazakh National Medical University"
+    }
   ],
-  "keywords": ["bronchopulmonary dysplasia", "ICOS", "CIBERSORT", "LASSO", "GSE32472", "GSE220135"],
+  "keywords": [
+    "bronchopulmonary dysplasia",
+    "ICOS",
+    "CIBERSORT",
+    "LASSO",
+    "GSE32472",
+    "GSE220135",
+    "T cells",
+    "blood cell composition",
+    "prematurity",
+    "Firth logistic regression",
+    "GSE271413"
+  ],
   "license": "MIT",
   "grants": [],
   "notes": "Funded by the Science Committee of the Ministry of Science and Higher Education of the Republic of Kazakhstan, grant AP22786227."

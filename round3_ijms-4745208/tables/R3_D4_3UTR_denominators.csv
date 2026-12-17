@@ -1,0 +1,3 @@
+"gene_set","n_genes","n_with_3UTR_in_universe","not_in_universe","universe_size"
+"65 down-regulated genes",65,60,"KLRC4-KLRK1; PLAAT4; SEPTIN1; TRAV12-2; TRAV20",16483
+"53 up-regulated genes",53,44,"H19; LOC441081; LOC728488; MCEMP1; MEG3; MIR224; RIPOR3; SNORD113-4; SNORD114-2",16483

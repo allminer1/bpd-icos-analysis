@@ -1,7 +1,18 @@
 *.rds
 *.gz
 *.tar
-data/
+/data/
 counts/
 .Rhistory
 .DS_Store
+__pycache__/
+
+# round 2: inputs and intermediate objects stay local
+round2/data/*
+!round2/data/README.md
+
+# round 3: small derived inputs are tracked; downloaded originals are not
+!round3_ijms-4745208/data/*.csv.gz
+round3_ijms-4745208/data/Cho2023_*.xlsx
+round3_ijms-4745208/data/TargetScan80_*.tsv
+round3_ijms-4745208/data/*.zip

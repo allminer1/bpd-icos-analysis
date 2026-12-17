@@ -1,0 +1,5 @@
+"set","n","severe_BPD","used_in"
+"all day-14 RNA-seq libraries",68,14,"unadjusted models (Figure 7B; Table S14; Figure 10)"
+"with gestational age, birth weight and sex",67,14,"models adjusted for GA, birth weight and sex (Figure 7B; Table S14)"
+"with DNA-methylation cell proportions",61,12,"-"
+"with covariates and DNA-methylation cell proportions",61,12,"models with cell proportions (Figure 7B; Figure 8; Tables S14 and S22)"

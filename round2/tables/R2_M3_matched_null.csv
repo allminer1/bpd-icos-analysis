@@ -1,0 +1,3 @@
+"target_def","observed","null_mean","null_lo","null_hi","empirical_P","B"
+"any resource",33,24.0314,18,31,0.0065993400659934,10000
+">= 2 resources",9,7.0014,3,12,0.242375762423758,10000

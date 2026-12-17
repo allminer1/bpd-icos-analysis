@@ -1,0 +1,12 @@
+gene,role,mean_log2,percentile
+IL6,LIS,4.88,15.6
+TNF,LIS,6.93,56.1
+IL1B,LIS,8.53,84.1
+CXCL8,LIS,9.14,91.2
+S100A8,LIS,11.8,99.7
+S100A9,LIS,10.82,98.8
+ALB,reference (not expressed in blood),4.34,7.1
+INS,reference (not expressed in blood),6.4,45.2
+SFTPC,reference (not expressed in blood),5.67,30.9
+CD3E,reference (expressed),8.82,87.7
+ACTB,reference (expressed),13.01,100.0

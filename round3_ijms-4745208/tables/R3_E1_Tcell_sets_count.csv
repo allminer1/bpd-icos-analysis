@@ -1,0 +1,8 @@
+cohort,model,n_Tcell_sets,n_Tcell_q05_negative
+GSE32472,U,133,31
+GSE32472,A1,133,0
+GSE32472,A2-markers,133,0
+GSE220135,U,121,18
+GSE220135,A,121,9
+GSE220135,A (n with methylation),121,16
+GSE220135,A+composition,121,10

@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this code or these results, please cite the article and this archive."
 title: "T-cell costimulation genes and immune composition in bronchopulmonary dysplasia: analysis code and intermediate results"
-version: 1.0.0
-date-released: 2026-09-24
+version: 2.0.0
+date-released: 2026-12-17
 license: MIT
 authors:
   - family-names: Tarabayeva
@@ -17,4 +17,9 @@ authors:
     given-names: Gulbarshyn
   - family-names: Izmailova
     given-names: Slu
-keywords: [bronchopulmonary dysplasia, ICOS, CIBERSORT, LASSO, GSE32472, GSE220135]
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.22944102
+    description: "All versions of this archive"
+repository-code: "https://github.com/allminer1/bpd-icos-analysis"
+keywords: [bronchopulmonary dysplasia, ICOS, CIBERSORT, LASSO, GSE32472, GSE220135, T cells, blood cell composition, prematurity, Firth logistic regression, GSE271413]

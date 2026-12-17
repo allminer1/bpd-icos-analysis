@@ -1,0 +1,122 @@
+[
+ {
+  "gsm": "GSM8376457",
+  "title": "S1, sample1, GEX",
+  "stage": "1 week",
+  "files": [
+   "GSM8376457_1317_1_barcodes.tsv.gz",
+   "GSM8376457_1317_1_features.tsv.gz",
+   "GSM8376457_1317_1_matrix.mtx.gz"
+  ]
+ },
+ {
+  "gsm": "GSM8376474",
+  "title": "S3, sample1, GEX",
+  "stage": "1 month",
+  "files": [
+   "GSM8376474_1338_3_barcodes.tsv.gz",
+   "GSM8376474_1338_3_features.tsv.gz",
+   "GSM8376474_1338_3_matrix.mtx.gz"
+  ]
+ },
+ {
+  "gsm": "GSM8376486",
+  "title": "S3, sample2, GEX",
+  "stage": "1 month",
+  "files": [
+   "GSM8376486_1318_3_barcodes.tsv.gz",
+   "GSM8376486_1318_3_features.tsv.gz",
+   "GSM8376486_1318_3_matrix.mtx.gz"
+  ]
+ },
+ {
+  "gsm": "GSM8376489",
+  "title": "S3, sample3, GEX",
+  "stage": "1 month",
+  "files": [
+   "GSM8376489_1317_3_barcodes.tsv.gz",
+   "GSM8376489_1317_3_features.tsv.gz",
+   "GSM8376489_1317_3_matrix.mtx.gz"
+  ]
+ },
+ {
+  "gsm": "GSM8376507",
+  "title": "S1, sample2, GEX",
+  "stage": "1 week",
+  "files": [
+   "GSM8376507_1369_1_barcodes.tsv.gz",
+   "GSM8376507_1369_1_features.tsv.gz",
+   "GSM8376507_1369_1_matrix.mtx.gz"
+  ]
+ },
+ {
+  "gsm": "GSM8376510",
+  "title": "S1, sample3, GEX",
+  "stage": "1 week",
+  "files": [
+   "GSM8376510_1328_1_barcodes.tsv.gz",
+   "GSM8376510_1328_1_features.tsv.gz",
+   "GSM8376510_1328_1_matrix.mtx.gz"
+  ]
+ },
+ {
+  "gsm": "GSM8376513",
+  "title": "S1, sample4, GEX",
+  "stage": "1 week",
+  "files": [
+   "GSM8376513_1490_1_barcodes.tsv.gz",
+   "GSM8376513_1490_1_features.tsv.gz",
+   "GSM8376513_1490_1_matrix.mtx.gz"
+  ]
+ },
+ {
+  "gsm": "GSM8376516",
+  "title": "S3, sample4, GEX",
+  "stage": "1 month",
+  "files": [
+   "GSM8376516_1490_3_barcodes.tsv.gz",
+   "GSM8376516_1490_3_features.tsv.gz",
+   "GSM8376516_1490_3_matrix.mtx.gz"
+  ]
+ },
+ {
+  "gsm": "GSM8376522",
+  "title": "S1, sample5, GEX",
+  "stage": "1 week",
+  "files": [
+   "GSM8376522_1467_1_barcodes.tsv.gz",
+   "GSM8376522_1467_1_features.tsv.gz",
+   "GSM8376522_1467_1_matrix.mtx.gz"
+  ]
+ },
+ {
+  "gsm": "GSM8376525",
+  "title": "S2, sample1, GEX",
+  "stage": "1 month",
+  "files": [
+   "GSM8376525_1467_2_barcodes.tsv.gz",
+   "GSM8376525_1467_2_features.tsv.gz",
+   "GSM8376525_1467_2_matrix.mtx.gz"
+  ]
+ },
+ {
+  "gsm": "GSM8376531",
+  "title": "S2, sample2, GEX",
+  "stage": "1 month",
+  "files": [
+   "GSM8376531_1424_2_barcodes.tsv.gz",
+   "GSM8376531_1424_2_features.tsv.gz",
+   "GSM8376531_1424_2_matrix.mtx.gz"
+  ]
+ },
+ {
+  "gsm": "GSM8376537",
+  "title": "S3, sample5, GEX",
+  "stage": "1 month",
+  "files": [
+   "GSM8376537_1328_3_barcodes.tsv.gz",
+   "GSM8376537_1328_3_features.tsv.gz",
+   "GSM8376537_1328_3_matrix.mtx.gz"
+  ]
+ }
+]

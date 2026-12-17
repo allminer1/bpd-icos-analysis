@@ -1,0 +1,2 @@
+"B","design","observed_AUC","null_mean","null_p2.5","null_p97.5","null_max","n_perm_no_gene_selected","n_null_ge_observed","P"
+1000,"1 x 10-fold per permutation",0.813019390581718,0.484595106186519,0.484764542936288,0.484764542936288,0.63342566943675,988,0,0.000999000999000999

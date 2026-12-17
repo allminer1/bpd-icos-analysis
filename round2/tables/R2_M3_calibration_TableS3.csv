@@ -1,0 +1,11 @@
+"rule","agree_pct","n_yes_S3","n_yes_rebuilt","both","S3_only","rebuilt_only"
+"miRDB score >= 50",100,20,20,20,0,0
+"miRDB score >= 60",97.6923076923077,20,14,14,6,0
+"miRDB score >= 70",97.3076923076923,20,13,13,7,0
+"miRDB score >= 80",96.5384615384615,20,11,11,9,0
+"miRWalk bindingp >= 0.95",98.4615384615385,25,29,25,0,4
+"miRWalk bindingp >= 0.97",98.0769230769231,25,28,24,1,4
+"miRWalk bindingp >= 0.99",97.6923076923077,25,27,23,2,4
+"miRWalk bindingp >= 1.00",97.6923076923077,25,27,23,2,4
+"TargetScan 8.0 conserved sites only",100,20,20,20,0,0
+"TargetScan 8.0 all sites (conserved + poorly conserved)",86.1538461538462,20,56,20,0,36

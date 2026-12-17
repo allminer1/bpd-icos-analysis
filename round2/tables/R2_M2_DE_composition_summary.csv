@@ -1,0 +1,6 @@
+"model","n_down","n_up","overlap65","overlap65_qonly","median_attenuation_pct","n_genes_q05_any"
+"A1",0,0,0,0,79.0457011130852,0
+"A2",0,0,0,0,88.8700413699586,0
+"A2-minus65",0,0,0,0,89.2691428188647,0
+"A2-markers",0,0,0,0,90.4096596066383,0
+"U+composition",0,0,0,0,71.8506568634991,0

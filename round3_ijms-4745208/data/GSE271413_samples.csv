@@ -1,0 +1,84 @@
+gsm,title,stage,lib,files
+GSM8376457,"S1, sample1, GEX",1 week,GEX,GSM8376457_1317_1_barcodes.tsv.gz;GSM8376457_1317_1_features.tsv.gz;GSM8376457_1317_1_matrix.mtx.gz
+GSM8376458,"TCB, sample1, GEX",term cord blood,GEX,GSM8376458_1379_TCB_barcodes.tsv.gz;GSM8376458_1379_TCB_features.tsv.gz;GSM8376458_1379_TCB_matrix.mtx.gz
+GSM8376459,"TCB, sample2, GEX",term cord blood,GEX,GSM8376459_1390_TCB_barcodes.tsv.gz;GSM8376459_1390_TCB_features.tsv.gz;GSM8376459_1390_TCB_matrix.mtx.gz
+GSM8376460,"TCB, sample2, TCR",term cord blood,TCR,GSM8376460_1390_TCB_TCR_filtered_contig_annotations.csv.gz
+GSM8376461,"TCB, sample2, BCR",term cord blood,BCR,GSM8376461_1390_TCB_BCR_filtered_contig_annotations.csv.gz
+GSM8376462,"adult, sample1, GEX",adult,GEX,GSM8376462_1393_adult_barcodes.tsv.gz;GSM8376462_1393_adult_features.tsv.gz;GSM8376462_1393_adult_matrix.mtx.gz
+GSM8376463,"adult, sample1, TCR",adult,TCR,GSM8376463_1393_adult_TCR_filtered_contig_annotations.csv.gz
+GSM8376464,"adult, sample1, BCR",adult,BCR,GSM8376464_1393_adult_BCR_filtered_contig_annotations.csv.gz
+GSM8376465,"PTCB, sample1, GEX",preterm cord blood,GEX,GSM8376465_1394_PTCB_barcodes.tsv.gz;GSM8376465_1394_PTCB_features.tsv.gz;GSM8376465_1394_PTCB_matrix.mtx.gz
+GSM8376466,"PTCB, sample1, TCR",preterm cord blood,TCR,GSM8376466_1394_PTCB_TCR_filtered_contig_annotations.csv.gz
+GSM8376467,"PTCB, sample1, BCR",preterm cord blood,BCR,GSM8376467_1394_PTCB_BCR_filtered_contig_annotations.csv.gz
+GSM8376468,"adult, sample2, GEX",adult,GEX,GSM8376468_1437_adult_barcodes.tsv.gz;GSM8376468_1437_adult_features.tsv.gz;GSM8376468_1437_adult_matrix.mtx.gz
+GSM8376469,"adult, sample2, TCR",adult,TCR,GSM8376469_1437_adult_TCR_filtered_contig_annotations.csv.gz
+GSM8376470,"adult, sample2, BCR",adult,BCR,GSM8376470_1437_adult_BCR_filtered_contig_annotations.csv.gz
+GSM8376471,"adult, sample3, GEX",adult,GEX,GSM8376471_1396_adult_barcodes.tsv.gz;GSM8376471_1396_adult_features.tsv.gz;GSM8376471_1396_adult_matrix.mtx.gz
+GSM8376472,"adult, sample3, TCR",adult,TCR,GSM8376472_1396_adult_TCR_filtered_contig_annotations.csv.gz
+GSM8376473,"adult, sample3, BCR",adult,BCR,GSM8376473_1396_adult_BCR_filtered_contig_annotations.csv.gz
+GSM8376474,"S3, sample1, GEX",1 month,GEX,GSM8376474_1338_3_barcodes.tsv.gz;GSM8376474_1338_3_features.tsv.gz;GSM8376474_1338_3_matrix.mtx.gz
+GSM8376475,"S3, sample1, TCR",1 month,TCR,GSM8376475_1338_3_TCR_filtered_contig_annotations.csv.gz
+GSM8376476,"S3, sample1, BCR",1 month,BCR,GSM8376476_1338_3_BCR_filtered_contig_annotations.csv.gz
+GSM8376477,"TCB, sample3, GEX",term cord blood,GEX,GSM8376477_1330_TCB_barcodes.tsv.gz;GSM8376477_1330_TCB_features.tsv.gz;GSM8376477_1330_TCB_matrix.mtx.gz
+GSM8376478,"TCB, sample3, TCR",term cord blood,TCR,GSM8376478_1330_TCB_TCR_filtered_contig_annotations.csv.gz
+GSM8376479,"TCB, sample3, BCR",term cord blood,BCR,GSM8376479_1330_TCB_BCR_filtered_contig_annotations.csv.gz
+GSM8376480,"TCB, sample4, GEX",term cord blood,GEX,GSM8376480_1324_TCB_barcodes.tsv.gz;GSM8376480_1324_TCB_features.tsv.gz;GSM8376480_1324_TCB_matrix.mtx.gz
+GSM8376481,"TCB, sample4, TCR",term cord blood,TCR,GSM8376481_1324_TCB_TCR_filtered_contig_annotations.csv.gz
+GSM8376482,"TCB, sample4, BCR",term cord blood,BCR,GSM8376482_1324_TCB_BCR_filtered_contig_annotations.csv.gz
+GSM8376483,"TCB, sample5, GEX",term cord blood,GEX,GSM8376483_1321_TCB_barcodes.tsv.gz;GSM8376483_1321_TCB_features.tsv.gz;GSM8376483_1321_TCB_matrix.mtx.gz
+GSM8376484,"TCB, sample5, TCR",term cord blood,TCR,GSM8376484_1321_TCB_TCR_filtered_contig_annotations.csv.gz
+GSM8376485,"TCB, sample5, BCR",term cord blood,BCR,GSM8376485_1321_TCB_BCR_filtered_contig_annotations.csv.gz
+GSM8376486,"S3, sample2, GEX",1 month,GEX,GSM8376486_1318_3_barcodes.tsv.gz;GSM8376486_1318_3_features.tsv.gz;GSM8376486_1318_3_matrix.mtx.gz
+GSM8376487,"S3, sample2, TCR",1 month,TCR,GSM8376487_1318_3_TCR_filtered_contig_annotations.csv.gz
+GSM8376488,"S3, sample2, BCR",1 month,BCR,GSM8376488_1318_3_BCR_filtered_contig_annotations.csv.gz
+GSM8376489,"S3, sample3, GEX",1 month,GEX,GSM8376489_1317_3_barcodes.tsv.gz;GSM8376489_1317_3_features.tsv.gz;GSM8376489_1317_3_matrix.mtx.gz
+GSM8376490,"S3, sample3, TCR",1 month,TCR,GSM8376490_1317_3_TCR_filtered_contig_annotations.csv.gz
+GSM8376491,"S3, sample3, BCR",1 month,BCR,GSM8376491_1317_3_BCR_filtered_contig_annotations.csv.gz
+GSM8376492,"S5, sample1, GEX",2 months,GEX,GSM8376492_1313_5_barcodes.tsv.gz;GSM8376492_1313_5_features.tsv.gz;GSM8376492_1313_5_matrix.mtx.gz
+GSM8376493,"S5, sample1, TCR",2 months,TCR,GSM8376493_1313_5_TCR_filtered_contig_annotations.csv.gz
+GSM8376494,"S5, sample1, BCR",2 months,BCR,GSM8376494_1313_5_BCR_filtered_contig_annotations.csv.gz
+GSM8376495,"PTCB, sample2, GEX",preterm cord blood,GEX,GSM8376495_1446_PTCB_barcodes.tsv.gz;GSM8376495_1446_PTCB_features.tsv.gz;GSM8376495_1446_PTCB_matrix.mtx.gz
+GSM8376496,"PTCB, sample2, TCR",preterm cord blood,TCR,GSM8376496_1446_PTCB_TCR_filtered_contig_annotations.csv.gz
+GSM8376497,"PTCB, sample2, BCR",preterm cord blood,BCR,GSM8376497_1446_PTCB_BCR_filtered_contig_annotations.csv.gz
+GSM8376498,"PTCB, sample3, GEX",preterm cord blood,GEX,GSM8376498_1445_PTCB_barcodes.tsv.gz;GSM8376498_1445_PTCB_features.tsv.gz;GSM8376498_1445_PTCB_matrix.mtx.gz
+GSM8376499,"PTCB, sample3, TCR",preterm cord blood,TCR,GSM8376499_1445_PTCB_TCR_filtered_contig_annotations.csv.gz
+GSM8376500,"PTCB, sample3, BCR",preterm cord blood,BCR,GSM8376500_1445_PTCB_BCR_filtered_contig_annotations.csv.gz
+GSM8376501,"PTCB, sample4, GEX",preterm cord blood,GEX,GSM8376501_1429_PTCB_barcodes.tsv.gz;GSM8376501_1429_PTCB_features.tsv.gz;GSM8376501_1429_PTCB_matrix.mtx.gz
+GSM8376502,"PTCB, sample4, TCR",preterm cord blood,TCR,GSM8376502_1429_PTCB_TCR_filtered_contig_annotations.csv.gz
+GSM8376503,"PTCB, sample4, BCR",preterm cord blood,BCR,GSM8376503_1429_PTCB_BCR_filtered_contig_annotations.csv.gz
+GSM8376504,"PTCB, sample5, GEX",preterm cord blood,GEX,GSM8376504_1400_PTCB_barcodes.tsv.gz;GSM8376504_1400_PTCB_features.tsv.gz;GSM8376504_1400_PTCB_matrix.mtx.gz
+GSM8376505,"PTCB, sample5, TCR",preterm cord blood,TCR,GSM8376505_1400_PTCB_TCR_filtered_contig_annotations.csv.gz
+GSM8376506,"PTCB, sample5, BCR",preterm cord blood,BCR,GSM8376506_1400_PTCB_BCR_filtered_contig_annotations.csv.gz
+GSM8376507,"S1, sample2, GEX",1 week,GEX,GSM8376507_1369_1_barcodes.tsv.gz;GSM8376507_1369_1_features.tsv.gz;GSM8376507_1369_1_matrix.mtx.gz
+GSM8376508,"S1, sample2, TCR",1 week,TCR,GSM8376508_1369_1_TCR_filtered_contig_annotations.csv.gz
+GSM8376509,"S1, sample2, BCR",1 week,BCR,GSM8376509_1369_1_BCR_filtered_contig_annotations.csv.gz
+GSM8376510,"S1, sample3, GEX",1 week,GEX,GSM8376510_1328_1_barcodes.tsv.gz;GSM8376510_1328_1_features.tsv.gz;GSM8376510_1328_1_matrix.mtx.gz
+GSM8376511,"S1, sample3, TCR",1 week,TCR,GSM8376511_1328_1_TCR_filtered_contig_annotations.csv.gz
+GSM8376512,"S1, sample3, BCR",1 week,BCR,GSM8376512_1328_1_BCR_filtered_contig_annotations.csv.gz
+GSM8376513,"S1, sample4, GEX",1 week,GEX,GSM8376513_1490_1_barcodes.tsv.gz;GSM8376513_1490_1_features.tsv.gz;GSM8376513_1490_1_matrix.mtx.gz
+GSM8376514,"S1, sample4, TCR",1 week,TCR,GSM8376514_1490_1_TCR_filtered_contig_annotations.csv.gz
+GSM8376515,"S1, sample4, BCR",1 week,BCR,GSM8376515_1490_1_BCR_filtered_contig_annotations.csv.gz
+GSM8376516,"S3, sample4, GEX",1 month,GEX,GSM8376516_1490_3_barcodes.tsv.gz;GSM8376516_1490_3_features.tsv.gz;GSM8376516_1490_3_matrix.mtx.gz
+GSM8376517,"S3, sample4, TCR",1 month,TCR,GSM8376517_1490_3_TCR_filtered_contig_annotations.csv.gz
+GSM8376518,"S3, sample4, BCR",1 month,BCR,GSM8376518_1490_3_BCR_filtered_contig_annotations.csv.gz
+GSM8376519,"S5, sample2, GEX",2 months,GEX,GSM8376519_1490_5_barcodes.tsv.gz;GSM8376519_1490_5_features.tsv.gz;GSM8376519_1490_5_matrix.mtx.gz
+GSM8376520,"S5, sample2, TCR",2 months,TCR,GSM8376520_1490_5_TCR_filtered_contig_annotations.csv.gz
+GSM8376521,"S5, sample2, BCR",2 months,BCR,GSM8376521_1490_5_BCR_filtered_contig_annotations.csv.gz
+GSM8376522,"S1, sample5, GEX",1 week,GEX,GSM8376522_1467_1_barcodes.tsv.gz;GSM8376522_1467_1_features.tsv.gz;GSM8376522_1467_1_matrix.mtx.gz
+GSM8376523,"S1, sample5, TCR",1 week,TCR,GSM8376523_1467-1_TCR_filtered_contig_annotations.csv.gz
+GSM8376524,"S1, sample5, BCR",1 week,BCR,GSM8376524_1467-1_BCR_filtered_contig_annotations.csv.gz
+GSM8376525,"S2, sample1, GEX",1 month,GEX,GSM8376525_1467_2_barcodes.tsv.gz;GSM8376525_1467_2_features.tsv.gz;GSM8376525_1467_2_matrix.mtx.gz
+GSM8376526,"S2, sample1, TCR",1 month,TCR,GSM8376526_1467_2_TCR_filtered_contig_annotations.csv.gz
+GSM8376527,"S2, sample1, BCR",1 month,BCR,GSM8376527_1467_2_BCR_filtered_contig_annotations.csv.gz
+GSM8376528,"S5, sample3, GEX",2 months,GEX,GSM8376528_1467_5_barcodes.tsv.gz;GSM8376528_1467_5_features.tsv.gz;GSM8376528_1467_5_matrix.mtx.gz
+GSM8376529,"S5, sample3, TCR",2 months,TCR,GSM8376529_1467_5_TCR_filtered_contig_annotations.csv.gz
+GSM8376530,"S5, sample3, BCR",2 months,BCR,GSM8376530_1467_5_BCR_filtered_contig_annotations.csv.gz
+GSM8376531,"S2, sample2, GEX",1 month,GEX,GSM8376531_1424_2_barcodes.tsv.gz;GSM8376531_1424_2_features.tsv.gz;GSM8376531_1424_2_matrix.mtx.gz
+GSM8376532,"S2, sample2, TCR",1 month,TCR,GSM8376532_1424_2_TCR_filtered_contig_annotations.csv.gz
+GSM8376533,"S2, sample2, BCR",1 month,BCR,GSM8376533_1424_2_BCR_filtered_contig_annotations.csv.gz
+GSM8376534,"S5, sample4, GEX",2 months,GEX,GSM8376534_1328_5_barcodes.tsv.gz;GSM8376534_1328_5_features.tsv.gz;GSM8376534_1328_5_matrix.mtx.gz
+GSM8376535,"S5, sample4, TCR",2 months,TCR,GSM8376535_1328_5_TCR_filtered_contig_annotations.csv.gz
+GSM8376536,"S5, sample4, BCR",2 months,BCR,GSM8376536_1328_5_BCR_filtered_contig_annotations.csv.gz
+GSM8376537,"S3, sample5, GEX",1 month,GEX,GSM8376537_1328_3_barcodes.tsv.gz;GSM8376537_1328_3_features.tsv.gz;GSM8376537_1328_3_matrix.mtx.gz
+GSM8376538,"S3, sample5, TCR",1 month,TCR,GSM8376538_1328_3_TCRfiltered_contig_annotations.csv.gz
+GSM8376539,"S3, sample5, BCR",1 month,BCR,GSM8376539_1328_3_BCR_filtered_contig_annotations.csv.gz

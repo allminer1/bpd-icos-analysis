@@ -1,0 +1,3 @@
+variable,AUC_cluster,P_cluster,rho_PC1,rho_PC2,rho_SV1,rho_with_GSM_order,eta2_scan_day_batches,scan_days,first_scan,last_scan,P_scanday_vs_BPD,P_scanday_vs_GA
+scan date (days since first scan),0.908,7.2022834428755255e-12,0.71,0.17,0.71,0.99,0.905,29,2009-04-03,2011-01-05,0.3830261697383026,0.27281052311208687
+GSM order,0.916,2.9202536523694927e-12,0.72,0.19,0.72,1.0,,29,2009-04-03,2011-01-05,0.3830261697383026,0.27281052311208687

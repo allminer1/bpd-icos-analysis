@@ -1,0 +1,5 @@
+"cohort","group","day_of_life"
+"GSE32472","all","median 14 (IQR 14-15; range 12-17; n = 95)"
+"GSE32472","BPD+","median 14 (IQR 14-14; range 12-17; n = 57)"
+"GSE32472","BPD-","median 14 (IQR 14-15; range 13-16; n = 38)"
+"GSE220135","all","nominal day 14 (GEO 'Day14'; Cho et al. give no sampling window)"
